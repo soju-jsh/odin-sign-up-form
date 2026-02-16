@@ -109,6 +109,18 @@ a {
     color: var(--primary);
 }
 
+#photo-credits {
+    position: absolute;
+    bottom: 1rem;
+    left: 50%;
+    transform: translate(-50%, 0);
+}
+
+#photo-credits a {
+    color: var(--black);
+    text-decoration: underline;
+}
+
 button {
     width: fit-content;
 
