@@ -1,0 +1,228 @@
+@font-face {
+    font-family: 'Norse';
+    src: url(fonts/Norse.otf) format('opentype');
+}
+
+@font-face {
+    font-family: 'Norsebold';
+    src: url(fonts/Norsebold.otf) format('opentype');
+}
+
+:root {
+    --white: #fff;
+    --black: #121212;
+    --gray: color-mix(in srgb, var(--black) 100%, var(--white) 50%);
+
+    --primary: #358599;   
+    --primary-subtle: #4896a3;
+    --danger: color-mix(in srgb, red 50%, var(--white) 100%);
+    --dirty-bg: #f1f1f1;
+    --white-bg: var(--white);
+
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+    color: var(--black);
+}
+
+.odin-project h1 {
+    font-family: 'Norse';
+    font-size: 4rem;
+    color: var(--white);
+}
+
+body > div {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+label {
+    text-transform: uppercase;
+    display: block;
+    font-weight: bold;
+    font-size: 0.75rem;
+
+    color: color-mix(in srgb, var(--black) 100%, var(--white) 50%)
+}
+
+.odin-project {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px;
+    width: 100%;
+    background-color: rgba(0 0 0 / 30%);
+}
+
+input,
+input:focus,
+input:user-invalid,
+input:invalid {
+    outline: none;
+}
+
+input {
+    width: 100%;
+    height: 2.5rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 2px solid rgba(0 0 0 / 10%);
+    padding: 1rem;
+}
+
+input:user-invalid:focus,
+input:focus {
+    border: 2px solid var(--primary-subtle);
+    box-shadow: 0 0 6px rgba(0 0 0 / 30%);
+}
+
+input:user-invalid {
+    border-color: var(--danger);
+}
+
+main {
+    flex: 2;
+    background-color: var(--dirty-bg);
+
+    display: flex;
+    align-items: center;
+}
+
+h2 {
+    margin-bottom: 1.75rem;
+}
+
+a {
+    text-decoration: none;
+    font-weight: bold;
+    color: var(--primary);
+}
+
+button {
+    width: fit-content;
+
+    border: none;
+    font-weight: bold;
+
+    color: var(--white);
+    background-color: var(--primary);
+
+    font-size: 1rem;
+    padding: 1rem 2rem;
+    border-radius: 8px;
+
+    margin: 0 0 2rem 0;
+
+    box-shadow: 4px 4px 8px rgba(0 0 0 / 10%);
+}
+
+
+#sidebar {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+
+    flex: 1;
+}
+
+#bg-img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center;
+}
+
+#odin-logo {
+    height: 120px;
+    object-fit: cover;
+}
+
+#login-form {
+    padding: 2rem;
+    padding-bottom: 2.5rem;
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    background-color: var(--white-bg);
+    box-shadow: 0px 4px 8px rgba(0 0 0 / 15%)
+}
+
+#login-form > div {
+    display: flex;
+    gap: 1rem;
+}
+
+#login-form > div > div {
+    flex: 1;
+}
+
+.form-container {
+    flex-grow: 1;
+}
+
+.submit-btn-container {
+    margin: 2rem 2rem;
+}
+
+.description {
+    padding: 2rem;
+    width: 100%;
+}
+
+@media (max-width: 1280px) {
+    main {
+        flex: 1;
+    }
+}
+
+@media (max-width: 1024px) {
+    body > div {
+        flex-direction: column;
+    }
+
+    #bg-img {
+        height: 360px;
+    }
+
+    #login-form > div{
+        flex-direction: column;
+    }
+
+    #login-form > div > div {
+        flex: 0;
+        width: 100%;
+    }
+
+    .form-container {
+        max-width: 960px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .form-container {
+        max-width: 720px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-container {
+        max-width: 420px;
+        margin: 0 auto;
+    }
+}

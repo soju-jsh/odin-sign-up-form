@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project: Sign-Up Form</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="module" src="index.js" defer></script>
+</head>
+<body>
+    <div>
+        <div id="sidebar">
+            <img src="images/bg-img.jpg" id="bg-img" alt="background-image">
+            <div class="odin-project">
+                <img src="images/odin-lined.png" id="odin-logo" alt="odin-lined">
+                <h1>Odin Project</h1>
+            </div>
+        </div>
+        <main>
+            <div class="form-container">
+                <div class="description">
+                    <h2>This is not a real online service! You know you need something like this in your life to help you realize your deepest dreams. Sign up <em>now</em> to get started.</h2>
+                    <h2>You <em>know</em> you want to.</h2>
+                </div>
+    
+                <form action="#" method="post" id="login-form">
+                    <h2>Let's Do This!</h2>
+                    <div>
+                        <div>
+                            <label for="firstname">First Name</label>
+                            <input type="text" id="firstname" name="first_name" required max="50">
+                        </div>
+                        <div>
+                            <label for="lastname">Last name</label>
+                            <input type="text" name="last_name" id="lastname" required max="50">
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <label for="email">Email</label>
+                            <input type="email" name="email" id="email" required max="50">
+                        </div>
+                        <div>
+                            <label for="phonenumber">Phone Number</label>
+                            <input type="tel" name="phonenumber" id="phonenumber" required>
+                        </div>
+                    </div>
+                    <div>
+                        <div>
+                            <label for="password">Password</label>
+                            <input type="password" name="password" id="password" required max="50">
+                        </div>
+                        <div>
+                            <label for="confirm-password">Confirm Password</label>
+                            <input type="password" id="confirm-password" required max="50">
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="submit-btn-container">
+                    <button type="submit" form="login-form">Create Account</button>
+                    <p>Already have an account? <a href="#">Log in</a></p>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
